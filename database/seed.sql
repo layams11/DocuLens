@@ -1,0 +1,2 @@
+-- DocuLens Optional Development Seed Script
+-- Populated in Phase 3+ after Flyway schema migrations are established.
